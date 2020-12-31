@@ -1,4 +1,3 @@
-IRSOLS Inc 2019-2021
 Last Modified : Dec 28.2020
 ---------------------------------------------------------
 # Kubernetes Dashboard Configuration Steps :(With NodePort)
