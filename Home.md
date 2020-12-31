@@ -5,7 +5,9 @@ Last Modified : Dec 28.2020
 
 **### Pre-Requisites (Optional ): **
 Download the official/recommended K8s dashboard yaml file and modify it. Modified version
-is included in this repo.
+is included in this repo. If you'd rather do modification yourself , perform following : 
+wget https://raw.githubusercontent.com/kubernetes/dashboard/v2.1.0/aio/deploy/recommended.yaml
+change the clusterIp to Nodeport as changed in the "kubernetes-dashboard-deployment.yml" file
 
 ### **Steps to deploy the K8s dashboard with NodePort**
 
